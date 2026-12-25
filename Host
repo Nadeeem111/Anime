@@ -5,6 +5,12 @@
     "home_url": "https://tv.garden/",
     "mega_domains": ["mega.nz", "mega.io"]
   },
+  {
+    "pckg_id": "com.nxsha",
+    "base_domain": "nxhsa.space",
+    "home_url": "https://nxsha.space/",
+    "mega_domains": ["mega.nz", "mega.io"]
+  },
 {
     "pckg_id": "com.reeltv",
     "base_domain": "reeltv.buzz",
